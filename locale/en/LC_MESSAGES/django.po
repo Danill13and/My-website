@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "Привет!"
+msgstr "Hello!"
+
+msgid "Это пример мультиязычного сайта на Django."
+msgstr "This is a multilingual site example using Django."
+
+msgid "Главная"
+msgstr "Home"

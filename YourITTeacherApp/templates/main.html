@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'main.css' %}">
+    <script src="../static/scripts.js"></script>
+    <link rel="icon" href="../../media/LOGO 1.png" type="image/x-icon">
+    <title>YourITTeacher</title>
+</head>
+<header>
+    <img src="../../media/LOGO 1.png" alt="logo1" class="logo1">
+    <div>
+        <form action="" method="GET">
+            {% csrf_token %}
+            <span class="spanSelect">Язык:</span>
+            <select name="language" id="language" onchange="this.form.submit()">
+                <option value="rus" selected>rus</option>
+                <option value="eng">eng</option>
+            </select>
+        </form>
+    </div>
+</header>
+<body>
+    <div class="logo">
+        <img src="../../media/LOGO 2.png" alt="logo2">
+    </div>
+    <div class="about">
+        <div class="box_aboutCard">
+            <div class="card">
+                <h1 class="h3_card">Привет!</h1>
+                <span class="span_card">Меня зовут Данил — я программист с опытом работы в сфере IT более 5 лет.</span>
+            </div>
+            <div class="card">
+                <h1 class="h3_card">В своей работе использую </h1>
+                <span class="span_card">Python, JavaScript, HTML, CSS, Figma, Scratch/JuniorScratch, а также инструменты автоматизации, такие как n8n.</span>
+            </div>
+            <div class="card">
+                <h1 class="h3_card">Разрабатываю</h1>
+                <span class="span_card">Веб-приложения, Telegram- и Discord-ботов, а также обучающие проекты.</span>
+            </div>
+            <div class="card">
+                <h1 class="h3_card">А так же</h1>
+                <span class="span_card">Постоянно развиваюсь и слежу за новыми технологиями в IT.</span>
+            </div>
+        </div>
+    </div>
+    <div class="skills">
+        <h1 class="h1_skills">Навыки</h1>
+        <div class="box_skills">
+            <div class="skills_card">
+                <img src="../../media/Python.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">Python</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/django.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">Django</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/sql.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">SQLite3</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/figma.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">Figma</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/javascript.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">JavaScript</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/node.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">Node</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/react.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">React</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/CSS.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">CSS</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/HTML.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">HTML</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/n8n.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">n8n</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/scratch.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">Scratch</span>
+            </div>
+            <div class="skills_card">
+                <img src="../../media/micrasoft_offer.png" alt="skill" class="skill_card_img">
+                <span class="skill_name">microsoft office</span>
+            </div>
+        </div>
+    </div>
+    <div class="project">
+        <div class="title">
+            <h1 class="h1_project">Мои проекты</h1>
+        </div>
+        <div class="box_project">
+            <div class="project_card">
+                <img src="../../media/Frame 18.jpg" alt="project photo">
+                <div class="box_project_text">
+                    <h3 class="h3_project">Website with music</h3>
+                    <span class="span_project">Платформа для прослушивания музыки с разделами по жанрам (классическая, рок и др.). Пользователь может воспроизводить треки, добавлять их в избранное и плейлисты. Интерфейс реализован с использованием HTML, CSS, JavaScript и имеет адаптивный дизайн. Есть панель управления воспроизведением и мультимедийная навигация.</span>
+                </div>
+            </div>
+            <div class="project_card">
+                <div class="box_project_text">
+                    <h3 class="h3_project">n8n project</h3>
+                    <span class="span_project">Универсальный Telegram-бот, сочетающий автоматическую отправку прогноза погоды и ответы на пользовательские запросы. Получает данные с OpenWeatherMap, отправляет их в Telegram и на email, а также сохраняет в Google Sheets. При сообщении от пользователя бот либо отвечает данными из таблицы, либо показывает актуальную погоду. Логика построена на условных переходах (Switch) для гибкой обработки запросов.</span>
+                </div>
+                <img src="../../media/Frame 18 (3).jpg" alt="project photo">
+            </div>
+            <div class="project_card">
+                <img src="../../media/Frame 18 (1).jpg" alt="project photo">
+                <div class="box_project_text">
+                    <h3 class="h3_project">Discord bot for Rust</h3>
+                    <span class="span_project">Бот для игрового сообщества Rust, который предоставляет пользователям персонализированную статистику: убийства, смерти, точность, дистанцию попаданий, K/D и другую информацию. Также поддерживает инвентаризацию предметов с отображением их стоимости в гривне. Реализована система команд и поддержка аватаров игроков.</span>
+                </div>
+            </div>
+            <div class="project_card">
+                <div class="box_project_text">
+                    <h3 class="h3_project">Discord bot for Dota2</h3>
+                    <span class="span_project">Бот для игроков Dota 2, который по команде отображает стоимость инвентаря пользователя, сортирует предметы по категориям (Arcane, Immortal и др.) и показывает редкие айтемы. Интегрирован с базой данных Steam Marketplace, поддерживает локализацию и динамическую генерацию ответов.</span>
+                </div>
+                <img src="../../media/Frame 18 (2).jpg" alt="project photo">
+            </div>
+        </div>
+    </div>
+    <div class="form">
+        <div class="form_text_box">
+            <h1 class="h1_form">
+                Заинтересовало?
+            </h1>
+            <span class="span_form">
+                Так подай же заявку по этой форме
+            </span>
+        </div>
+        <form action="" method="POST" class="form_box">
+            {% csrf_token %}
+            <div class="name_form">
+                <div class="form_card">
+                    <span class="input_text">
+                        Имя
+                    </span>
+                    <input type="text" class="input" style="width: 80%;" name="name">
+                </div>
+                <div class="form_card">
+                    <span class="input_text">
+                        Фамилия
+                    </span>
+                    <input type="text" class="input" style="width: 80%;" name="surname">
+                </div>
+            </div>
+            <div class="form_card" style="width: 80%;">
+                <span class="input_text">
+                    Возраст
+                </span>
+                <input type="number" class="input" style="width: 80%;" name="age">
+            </div>
+            <div class="form_card" style="width: 80%;">
+                <span class="input_text">
+                    Номер телефона
+                </span>
+                <input type="tel" class="input" style="width: 80%;" name="tell">
+            </div>
+            <div class="form_card" style="width: 80%;">
+                <span class="input_text">
+                    Соцсеть для связи
+                </span>
+                <input type="text" class="input" style="width: 80%;" name="sosial_media">
+            </div>
+            <div class="form_card">
+                <button class="button" type="submit"><span>Click it</span></button>
+            </div>
+        </form>
+    </div>
+</body>
+<footer>
+    <div class="box_sosial_media">
+        <div class="box">
+            <div class="sosial_media">
+                <a href="https://www.instagram.com/danill13and/?next=%2F" class="a_sosial">
+                    <span class="sosial_span">Instagram</span>
+                <img src="../../media/instagram.png" alt="sosial_logo" class="sosial_img">
+                </a>
+            </div>
+            <div class="sosial_media">
+                <a href="https://github.com/Danill13and" class="a_sosial">
+                    <span class="sosial_span">Github</span>
+                    <img src="../../media/github.png" alt="sosial_logo" class="sosial_img">
+                </a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="sosial_media">
+                <a href="https://www.fiverr.com/danill13and?public_mode=true" class="a_sosial">
+                    <span class="sosial_span">Fiverr</span>
+                <img src="../../media/fiverr.png" alt="sosial_logo" class="sosial_img">
+                </a>
+            </div>
+            <div class="sosial_media">
+                <a href="https://www.olx.ua/d/obyavlenie/repetitor-programmirovaniya-i-informatiki-IDY0ymL.html" class="a_sosial">
+                    <span class="sosial_span">OlX</span>
+                    <img src="../../media/olx.png" alt="sosial_logo" class="sosial_img">
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+</html>

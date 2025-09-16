@@ -1,0 +1,476 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* Десктопные стили по умолчанию */
+header {
+    background-color: #D9DEFF;
+    padding: 10px 150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo1 {
+    width: 90px;
+    height: 50px;
+}
+
+.spanSelect {
+    font-size: 24px;
+}
+
+select {
+    font-size: 22px;
+    border: none;
+    background-color: #D9DEFF;
+}
+
+select option:hover {
+    background-color: #D9DEFF;
+    border: none;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px;
+    gap: 10px;
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    padding-top: 18px;
+}
+
+.box_aboutCard {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 10px 0px;
+    gap: 40px;
+    width: 1260px;
+    max-width: 100%;
+}
+
+.card {
+    background-color: #E6EAFF;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 462px;
+    height: 185px;
+    padding: 20px 20px;
+    gap: 10px;
+}
+
+.h3_card {
+    color: #335CFF;
+    font-size: 25px;
+}
+
+.span_card {
+    font-size: 25px;
+}
+
+.skills {
+    background-color: #7A8BFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 38px 182px 59px 182px;
+}
+
+.box_skills {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: flex-start;
+    padding: 0px;
+    gap: 10px;
+    width: 736px;
+    max-width: 100%;
+}
+
+.h1_skills {
+    color: white;
+    font-size: 96px;
+}
+
+.skills_card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 20px;
+    background-color: white;
+    width: 162px;
+    padding: 20px 15px;
+    gap: 5px;
+}
+
+.skill_card_img {
+    width: 48px;
+    height: 48px;
+}
+
+.project {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px 114px 10px 114px;
+}
+
+.project_card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+    padding: 30px 15px;
+    background-color: #F6F8FF;
+    width: 1052px;
+    max-width: 100%;
+    height: 257px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: #0D00FF;
+    padding: 10px;
+}
+
+.box_project {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.box_project_text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    width: 645.36px;
+    max-width: 100%;
+    height: 197px;
+}
+
+.h3_project {
+    color: #335CFF;
+    font-size: 25px;
+}
+
+.span_project {
+    font-size: 20px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: row;
+    padding: 14px 114px 49px 114px;
+    gap: 10px;
+    background-color: #E6EAFF;
+    width: 100%;
+}
+
+.h1_form {
+    font-size: 48px;
+}
+
+.span_form {
+    font-size: 25px;
+}
+
+.form_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    width: 521px;
+    max-width: 100%;
+}
+
+.name_form {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+}
+
+.form_card {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    font-size: 24px;
+    padding: 10px;
+    gap: 10px;
+    width: auto;
+}
+
+.input {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 5px 14px;
+    gap: 10px;
+    background: #FFFFFF;
+    border: none;
+    border-bottom: 2px solid #335CFF;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.button {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 10px;
+    width: 400px;
+    max-width: 100%;
+    background: #FFFFFF;
+    border: 2px solid #335CFF;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.box_sosial_media {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    background-color: #5D72FC;
+    padding: 10px;
+    gap: 5px;
+    width: 100%;
+}
+
+.sosial_media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    color: white;
+    font-size: 20px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.a_sosial {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    text-decoration: none;
+    gap: 5px;
+}
+
+.sosial_span {
+    color: white;
+}
+
+.sosial_img {
+    width: 48px;
+    height: 48px;
+}
+
+/* Адаптация для планшетов */
+@media (max-width: 992px) {
+    header {
+        padding: 10px 40px;
+    }
+    
+    .skills {
+        padding: 30px 40px;
+    }
+    
+    .project {
+        padding: 15px 40px;
+    }
+    
+    .project_card {
+        height: auto;
+    }
+    
+    .form {
+        padding: 20px 40px;
+    }
+    
+    .h1_skills {
+        font-size: 72px;
+    }
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+    header {
+        padding: 10px 20px;
+    }
+    
+    .logo1 {
+        width: 70px;
+        height: 40px;
+    }
+    
+    .spanSelect {
+        font-size: 16px;
+    }
+    
+    select {
+        font-size: 16px;
+    }
+    
+    .box_aboutCard {
+        gap: 20px;
+    }
+    
+    .card {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+    
+    .h3_card, .span_card {
+        font-size: 1.2rem;
+    }
+    
+    .skills {
+        padding: 20px;
+    }
+    
+    .h1_skills {
+        font-size: 48px;
+    }
+    
+    .skills_card {
+        width: calc(50% - 15px);
+        font-size: 1rem;
+        padding: 15px 10px;
+    }
+    
+    .skill_card_img {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .project {
+        padding: 15px 20px;
+    }
+    
+    .project_card {
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .box_project_text {
+        width: 100%;
+        height: auto;
+    }
+    
+    .h3_project, .span_project {
+        font-size: 1rem;
+    }
+    
+    .form {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .form_text_box {
+        text-align: center;
+    }
+    
+    .name_form {
+        flex-direction: column;
+    }
+    
+    .form_card {
+        width: 100%;
+        font-size: 1rem;
+    }
+    
+    .box_sosial_media {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .box {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .sosial_media {
+        font-size: 1rem;
+    }
+    
+    .sosial_img {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+/* Адаптация для очень маленьких экранов */
+@media (max-width: 480px) {
+    .h1_skills {
+        font-size: 36px;
+    }
+    
+    .skills_card {
+        width: 100%;
+    }
+    
+    .h1_form {
+        font-size: 32px;
+    }
+    
+    .span_form {
+        font-size: 1.1rem;
+    }
+}
